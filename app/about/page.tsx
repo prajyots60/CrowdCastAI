@@ -2,6 +2,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Brain, Code, Database, Github, LineChart } from "lucide-react"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import Testimonials from "@/components/Testimonials"
 
 export default function AboutPage() {
   return (
@@ -209,6 +210,24 @@ export default function AboutPage() {
               </div>
             </CardContent>
           </Card>
+
+          <Card>
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2"> 
+                <Database className="h-5 w-5 text-primary" />
+                Testimonials
+              </CardTitle>  
+              <CardDescription>Credits and thanks</CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-4"> 
+              
+
+              <Testimonials />
+              
+            </CardContent>
+          </Card>
+
+         
         </div>
       </div>
     </div>

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Asha Patel",
+    "role": "Founder, EduGrow",
+    "avatar": "/asha.png",
+    "quote": "CrowdCastAI helped us validate our idea within weeks. The insights were actionable and immediate.",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "name": "Liam Chen",
+    "role": "Product Manager, Bookly",
+    "avatar": "/liam.png",
+    "quote": "Simple integration and realistic predictions — saved our team a lot of guesswork.",
+    "rating": 4
+  },
+  {
+    "id": 3,
+    "name": "Nora Diaz",
+    "role": "CEO, GreenPick",
+    "avatar": "/nora.png",
+    "quote": "The results were consistent and useful for prioritizing features during our MVP stage.",
+    "rating": 5
+  }
+]

@@ -2,6 +2,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Brain, PiggyBank, LineChart, ArrowRight } from "lucide-react"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+import Testimonials from "@/components/Testimonials"
 
 export default function Home() {
   return (
@@ -102,6 +103,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Testimonials />
+
     </div>
   )
 }

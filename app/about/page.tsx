@@ -205,7 +205,9 @@ export default function AboutPage() {
                 <p className="text-sm text-muted-foreground mb-4">
                   Have questions or feedback? We'd love to hear from you!
                 </p>
-                <Button>Contact Us</Button>
+                <Link href="/contact">
+                  <Button>Contact Us</Button>
+                </Link>
               </div>
             </CardContent>
           </Card>
